@@ -3,10 +3,10 @@ let lista_invitati = ['Veronica@gmail.com','Sara@gmail.com','Giulia@gmail.com','
 const mail = prompt('mail');
 let risultato=false; //dato boolean
 
-for(i=0;i<lista_invitati.length;i++){
+for(i=0;i<lista_invitati.length;i++){ //metodo alternativo al break (let i=0;risultato===false && i<lista_invitati, i++)
     if(mail==lista_invitati[i]){
         risultato=true; //dato boolean
-        break;
+        break; // mi permette di non scrollare tutto il contenuto dela lista ma fermarsi 
     }
 }
 
